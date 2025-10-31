@@ -1,0 +1,25 @@
+import Navbar from './components/Navbar';
+import Hero from './components/Hero';
+import Projects from './components/Projects';
+import Skills from './components/Skills';
+import Experience from './components/Experience';
+import Contact from './components/Contact';
+import Footer from './components/Footer';
+import { profile, projects, skills, experiences } from './data';
+
+function App() {
+
+  return (
+    <div className="min-h-screen">
+      <Navbar />
+      <Hero profile={profile} />
+      <Projects projects={projects} />
+      <Skills skills={skills} />
+      <Experience experiences={experiences} />
+      <Contact />
+      <Footer />
+    </div>
+  );
+}
+
+export default App;
